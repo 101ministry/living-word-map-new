@@ -211,6 +211,118 @@ body.parchment-lock {
   color: var(--accent);
 }
 
+.morning-class-form label {
+  display: block;
+  margin: 0.9rem 0 0.3rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.morning-class-form input[type="email"],
+.morning-class-form input[type="text"] {
+  width: 100%;
+  max-width: 24rem;
+  box-sizing: border-box;
+  padding: 0.55rem 0.7rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--bg-panel);
+  color: var(--text);
+  font: inherit;
+}
+
+.morning-class-hp {
+  position: absolute;
+  left: -9999px;
+  height: 0;
+  overflow: hidden;
+}
+
+.morning-class-status {
+  min-height: 1.4em;
+  color: var(--text-muted);
+}
+
+body.guidelines-page,
+.guidelines-embed {
+  background: #070707;
+  color: #f4efe6;
+}
+body.guidelines-page .guidelines-kicker,
+.guidelines-embed .guidelines-kicker {
+  margin: 0;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #c9892a;
+}
+body.guidelines-page .legal-page h1,
+.guidelines-embed h1 {
+  color: #e0a030;
+  font-size: 2.4rem;
+  margin-bottom: 0.15rem;
+}
+body.guidelines-page .legal-updated,
+.guidelines-embed .legal-updated {
+  color: #e0a030;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.2rem;
+}
+body.guidelines-page .guidelines-card,
+.guidelines-embed .guidelines-card {
+  margin-top: 0.5rem;
+  padding: 1.25rem 1.2rem 1.5rem;
+  background: #14110e;
+  border: 1px solid rgba(224, 160, 48, 0.35);
+  border-top: 3px solid #e0a030;
+  border-radius: 16px;
+}
+body.guidelines-page .guidelines-card h2,
+.guidelines-embed .guidelines-card h2 {
+  color: #e0a030;
+}
+body.guidelines-page .guidelines-card p,
+body.guidelines-page .guidelines-card li,
+.guidelines-embed .guidelines-card p,
+.guidelines-embed .guidelines-card li {
+  color: #f4efe6;
+}
+body.guidelines-page .guidelines-card a,
+.guidelines-embed .guidelines-card a {
+  color: #d4782a;
+}
+body.guidelines-page .guidelines-card a:hover,
+.guidelines-embed .guidelines-card a:hover {
+  color: #f0c36a;
+}
+.guidelines-embed {
+  margin: 0.5rem 0 1.5rem;
+  padding: 1.35rem 1.15rem 1.5rem;
+  border-radius: 16px;
+}
+.guidelines-embed .guidelines-prayer {
+  margin-top: 1rem;
+}
+.guidelines-embed .guidelines-prayer h2 {
+  margin-top: 0;
+}
+.guidelines-embed .guidelines-prayer .prayer-note {
+  margin: 0 0 0.75rem;
+  color: #e0a030;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.05rem;
+}
+.guidelines-embed .guidelines-prayer .prayer-text {
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  border: none;
+  color: #f4efe6;
+  max-height: none;
+  overflow: visible;
+}
+
 .header-study-link {
   display: inline-block;
   margin: 0.35rem 0 0;

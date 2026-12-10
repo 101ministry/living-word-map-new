@@ -9,14 +9,14 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,400&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css?v=117" />
-  <link rel="stylesheet" href="topic-wheel.css?v=3" />
+  <link rel="stylesheet" href="topic-wheel.css?v=5" />
   <script src="site-theme.js?v=9"></script>
 </head>
 <body class="topic-wheel-page">
   <header class="topic-wheel-header">
     <a class="topic-wheel-back" href="index.html">Living Word Map</a>
     <h1>Attitudes &amp; Identities</h1>
-    <p>Spin one of the 11 roots. The wheel that opens next holds the topics for that root. Those teachings are new, and separate from Core Prayer &amp; Videos.</p>
+    <p>Spin one of the 11 roots. The wheel that opens next holds the topics for that root. Those teachings are new, and separate from Instructional Videos.</p>
   </header>
   <main class="topic-wheel-main">
     <div class="topic-wheel-stage">
@@ -24,6 +24,7 @@
       <div class="topic-wheel-disk">
         <div class="topic-wheel-pointer" aria-hidden="true"></div>
         <canvas id="wheel" width="640" height="640" aria-label="Topic wheel"></canvas>
+        <p id="wheel-readout" class="topic-wheel-readout" aria-live="polite"></p>
       </div>
       <div class="topic-wheel-actions">
         <button type="button" id="wheel-spin" class="btn-accent">Spin</button>
@@ -35,9 +36,13 @@
       <h2 id="wheel-topic">Spin the wheel</h2>
       <p id="wheel-root-name" class="topic-wheel-root"></p>
       <ol id="wheel-log" class="wheel-log"></ol>
+      <div id="wheel-log-tools" class="wheel-log-tools" hidden>
+        <button type="button" id="wheel-save-log" class="text-btn">Save log</button>
+        <button type="button" id="wheel-reset-log" class="text-btn">Reset log</button>
+      </div>
       <p id="wheel-teaching" class="topic-wheel-note">Chosen topics stay in this list. The order is also saved in data/TOPIC-WHEEL-LOG.txt.</p>
     </section>
   </main>
-  <script src="topic-wheel.js?v=4"></script>
+  <script src="topic-wheel.js?v=9"></script>
 </body>
 </html>

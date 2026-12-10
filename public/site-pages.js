@@ -51,10 +51,24 @@
       window.dispatchEvent(new CustomEvent('lwm:site-page-downloads'));
     }
     window.LwmSiteTheme?.apply?.();
-    if (!options.replace && window.history?.replaceState) {
+    if (window.history?.replaceState) {
       const url = new URL(window.location.href);
-      url.searchParams.set('site', next);
-      window.history.replaceState({ sitePage: next }, '', url);
+      if (next === 'map') {
+        url.searchParams.delete('site');
+        url.searchParams.delete('globe-and-constellation-map');
+        const extra = url.searchParams.toString();
+        url.search = extra ? `?globe-and-constellation-map&${extra}` : '?globe-and-constellation-map';
+      } else if (!options.replace) {
+        url.searchParams.delete('globe-and-constellation-map');
+        url.searchParams.set('site', next === 'prayer-videos' ? 'core-prayers' : next);
+      } else if (next === 'prayer-videos' && url.searchParams.get('site') !== 'core-prayers') {
+        url.searchParams.set('site', 'core-prayers');
+      } else {
+        return;
+      }
+      if (url.href !== window.location.href) {
+        window.history.replaceState({ sitePage: next }, '', url);
+      }
     }
   }
 
@@ -62,14 +76,16 @@
     const path = (window.location.pathname || '').split('/').pop() || '';
     if (path === 'repentance-project.html' || path === 'repentance-project') return false;
     const params = new URLSearchParams(window.location.search);
-    if (params.has('site') || params.has('view') || params.has('topic')) return false;
+    if (params.has('site') || params.has('view') || params.has('topic') || params.has('globe-and-constellation-map')) return false;
     const hash = (location.hash || '').slice(1);
     return hash !== 'study-full' && hash !== 'camp';
   }
 
   function resolveInitialPage() {
     const params = new URLSearchParams(window.location.search);
+    if (params.has('globe-and-constellation-map')) return 'map';
     const site = params.get('site');
+    if (site === 'core-prayers' || site === 'site-core-prayers') return 'prayer-videos';
     if (site) return normalize(site);
     if (params.get('watch')) return 'prayer-videos';
     if (params.get('view') || params.get('topic')) return 'map';
@@ -117,7 +133,7 @@
           }
         }
         if (page === 'prayer-videos') {
-          document.getElementById('core-prayer-panel')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          document.getElementById('teaching-panel')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
         }
         if (page === 'map') {
           document.getElementById('map')?.scrollIntoView({ behavior: 'smooth', block: 'start' });

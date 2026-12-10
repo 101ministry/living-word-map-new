@@ -11,7 +11,7 @@
 
   if (!playerHost || !videoPicker || !chapterList) return;
 
-  seriesTitle && (seriesTitle.textContent = data.series || 'Teaching Videos');
+  seriesTitle && (seriesTitle.textContent = 'Instructional Videos');
 
   const videos = data.videos.slice().sort((a, b) => a.day - b.day || a.part - b.part);
   const topicIndex = data.topicIndex || {};
@@ -356,7 +356,7 @@
     if (!Number.isFinite(n) || !topicEntry(n)) return false;
     try {
       const url = new URL(window.location.href);
-      url.searchParams.set('site', 'prayer-videos');
+      url.searchParams.set('site', 'core-prayers');
       url.searchParams.set('watch', String(n));
       window.history.replaceState({ sitePage: 'prayer-videos' }, '', url);
     } catch { /* ignore */ }
