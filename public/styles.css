@@ -5449,6 +5449,13 @@ html.is-globe-view .header-menu-btn.btn-icon {
   max-width: 100%;
 }
 
+.site-nav-stack {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.45rem;
+}
+
 .site-nav-btn {
   appearance: none;
   flex: 0 1 auto;
