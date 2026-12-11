@@ -3,6 +3,27 @@ window.DOWNLOADS_PDFS = {
   "description": "Studies and prayers from the ministry library. Tap to download.",
   "items": [
     {
+      "title": "Spirit of Love - The Married Version",
+      "summary": "Topic 666 in a marriage: the spirit of love as a spirit spouse already in both bloodlines, the arguments that follow preference, and the union God designed.",
+      "href": "downloads/spirit-of-love-the-married-version.pdf",
+      "download": "Spirit of Love - The Married Version.pdf",
+      "made": "2026-12-11"
+    },
+    {
+      "title": "CASE STUDIES - “Do things my Way / way”",
+      "summary": "The same temptation set side by side: how the unbeliever walks out life, and how the bloodline repentance believer walks out life, from Temptation through Who is Being Served.",
+      "href": "downloads/case-studies-do-things-my-way.pdf",
+      "download": "CASE STUDIES - Do things my Way - way.pdf",
+      "made": "2026-12-08"
+    },
+    {
+      "title": "Response Ability",
+      "summary": "IF and THEN on salvation lived from the inside out, records in the Court of Heaven, the Ekklesia, destiny spoken with the nine voices, and the personality that speaks against God's design.",
+      "href": "downloads/response-ability.pdf?v=2",
+      "download": "Response Ability.pdf",
+      "made": "2026-12-04"
+    },
+    {
       "title": "Love >> Apathy >> Bitterness",
       "summary": "1 Corinthians 13 set in three equal columns: love, the apathy that stands in for it, and the bitterness that replaces it. Each column reads from top to bottom.",
       "href": "downloads/love-apathy-bitterness.pdf?v=2",

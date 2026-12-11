@@ -7,6 +7,20 @@ New-Item -ItemType Directory -Force -Path $OutDir | Out-Null
 
 $items = @(
   @{
+    src = 'Spirit of Love - The Married Version.pdf'
+    file = 'spirit-of-love-the-married-version.pdf'
+    title = 'Spirit of Love - The Married Version'
+    summary = 'Topic 666 in a marriage: the spirit of love as a spirit spouse already in both bloodlines, the arguments that follow preference, and the union God designed.'
+    made = '2026-12-11'
+  },
+  @{
+    src = 'Response Ability.pdf'
+    file = 'response-ability.pdf'
+    title = 'Response Ability'
+    summary = 'IF and THEN on salvation lived from the inside out, records in the Court of Heaven, the Ekklesia, destiny spoken with the nine voices, and the personality that speaks against God''s design.'
+    made = '2026-12-04'
+  },
+  @{
     src = 'Love-Apathy-Bitterness.pdf'
     file = 'love-apathy-bitterness.pdf'
     title = 'Love >> Apathy >> Bitterness'
@@ -176,6 +190,20 @@ $items = @(
     made = '2026-09-14'
   },
   @{
+    src = 'Incubus-the-Jealous-and-Destructive-Tales-from-the-World-Mythology-Bible.pdf'
+    file = 'incubus-jealous-destructive.pdf'
+    title = 'Incubus - the Jealous & Destructive'
+    summary = 'Possessive man: world, mythology with hear-clips, Bible (BSB), and teaching videos for the Topics 666 named in the study.'
+    made = '2026-09-21'
+  },
+  @{
+    src = 'Succubus-Tales-from-the-World-Mythology-Bible.pdf'
+    file = 'succubus-tales-world-mythology-bible.pdf'
+    title = 'Succubus - Tales from the World, from Mythology, from the Bible'
+    summary = 'Forbidden-woman pattern: world, mythology with hear-clips, Bible (BSB), and teaching videos for the Topics 666 named in the study.'
+    made = '2026-09-21'
+  },
+  @{
     src = 'Spirit Spouses - Identify, Root Out, and Divorce.pdf'
     file = 'spirit-spouses-identify-root-out-divorce.pdf'
     title = 'Spirit Spouses - Identify, Root Out, Divorce'
@@ -186,6 +214,20 @@ $items = @(
     file = 'supersessionism-biblical-study.pdf'
     title = 'Supersessionism vs Scripture'
     summary = 'Replace vs graft: passages on Israel and the church side by side.'
+  },
+  @{
+    src = 'The Greek Yoke or Temple of Unbelief.pdf'
+    file = 'the-greek-yoke-or-temple-of-unbelief.pdf'
+    title = 'The Greek: Yoke or Temple of Unbelief'
+    summary = '2 Corinthians 6:14-18 for a child, a teenager, then an adult: a mismatched yoke is one life answering the Spirit and the other answering familiar spirit suggestions.'
+    made = '2026-10-13'
+  },
+  @{
+    src = 'The-Minions-of-the-Spirit-Spouse.pdf'
+    file = 'minions-of-the-spirit-spouse.pdf'
+    title = 'The Minions of the Spirit Spouse'
+    summary = 'Topics 442-573 counted in league with succubus (561) and incubus (503): 96 support the lure, 105 support the jailer, 69 serve both.'
+    made = '2026-09-23'
   },
   @{
     src = 'The PATH of understanding.pdf'
