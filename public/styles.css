@@ -5449,6 +5449,59 @@ html.is-globe-view .header-menu-btn.btn-icon {
   max-width: 100%;
 }
 
+.instruction-guidelines-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 5.5rem 1rem 2rem;
+  background: rgba(10, 11, 15, 0.55);
+}
+
+.instruction-guidelines-overlay[hidden] {
+  display: none;
+}
+
+.instruction-guidelines-card {
+  position: relative;
+  width: min(420px, 100%);
+  padding: 1.35rem 1.2rem 1.2rem;
+  border: 1px solid rgba(201, 162, 39, 0.45);
+  border-radius: 12px;
+  background: #12141c;
+  color: #f4efe6;
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.45);
+}
+
+.instruction-guidelines-card p {
+  margin: 0;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.45rem;
+  line-height: 1.35;
+}
+
+.instruction-guidelines-card a {
+  color: #e0a030;
+}
+
+.instruction-guidelines-close {
+  position: absolute;
+  top: 0.35rem;
+  right: 0.35rem;
+  font-size: 2.2rem;
+  line-height: 1;
+  width: 2.1rem;
+  height: 2.1rem;
+  padding: 0;
+  color: #f0ead6;
+  border: 1px solid rgba(201, 162, 39, 0.42);
+  border-radius: 6px;
+  background: transparent;
+  cursor: pointer;
+}
+
 .site-nav-stack {
   display: flex;
   flex-direction: column;

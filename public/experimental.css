@@ -898,6 +898,17 @@ a.mobile-nav-link {
   box-shadow: 0 18px 48px rgba(0, 0, 0, 0.45);
 }
 
+.found-us-card--guidelines {
+  width: min(760px, 100%);
+  max-height: calc(100vh - 5.5rem);
+  overflow: auto;
+}
+
+.found-us-card .guidelines-embed {
+  margin: 1rem 0 0;
+  padding: 0.35rem 0 0;
+}
+
 .found-us-card h2 {
   margin: 0 3.5rem 0.65rem 0;
   font-family: "Cormorant Garamond", Georgia, serif;
@@ -949,5 +960,55 @@ a.mobile-nav-link {
 }
 
 .found-us-extra a {
+  color: var(--accent, #d4af37);
+}
+
+.lwm-say {
+  max-width: 44rem;
+  margin: 0 auto 1.75rem;
+  padding: 1rem 1rem 0.85rem;
+  border: 1px solid rgba(201, 162, 39, 0.35);
+  border-radius: 14px;
+  background: rgba(12, 10, 16, 0.45);
+}
+
+.lwm-say-label {
+  display: block;
+  margin-bottom: 0.45rem;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.55rem;
+  color: var(--quote, #f0ead6);
+}
+
+.lwm-say-row {
+  display: flex;
+  gap: 0.55rem;
+}
+
+.lwm-say-row input {
+  flex: 1;
+  min-width: 0;
+  padding: 0.7rem 0.8rem;
+  border-radius: 10px;
+  border: 1px solid rgba(201, 162, 39, 0.35);
+  background: rgba(0, 0, 0, 0.25);
+  color: inherit;
+  font: inherit;
+}
+
+.lwm-say-status {
+  min-height: 1.2rem;
+  margin: 0.55rem 0 0;
+  font-size: 0.88rem;
+  color: var(--text-muted, #8a8798);
+}
+
+.lwm-say-result {
+  margin-top: 0.75rem;
+  white-space: pre-wrap;
+  line-height: 1.5;
+}
+
+.lwm-say-result a {
   color: var(--accent, #d4af37);
 }

@@ -73,7 +73,7 @@
     reportChoice(value);
     saveChoice(value);
     if (value === 'camp') {
-      location.href = 'index.html?site=map&view=camp';
+      location.href = 'index.html?globe-and-constellation-map&view=camp';
       return;
     }
     if (value === 'slack') {
